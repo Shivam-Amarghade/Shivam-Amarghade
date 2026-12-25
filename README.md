@@ -4,7 +4,7 @@
 
 I'm a Computer Science & Business Systems undergraduate passionate about building web applications and solving problems through code.
 
-- 💻 Interested in Backend Development
+- 💻 Interested in full stack Development
 - 🌱 Learning Data Structures & Algorithms in Java
 - 🚀 Building projects with the MERN Stack
 - 🤝 Always open to learning and collaborating
