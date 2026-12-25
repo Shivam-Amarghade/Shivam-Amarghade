@@ -22,3 +22,11 @@ I'm a Computer Science & Business Systems undergraduate passionate about buildin
 - GitHub: https://github.com/Shivam-Amarghade
 - LinkedIn: [Add your LinkedIn URL]
 
+
+<h2 align="center">⚡ Tech Stack & Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,mysql,html,css,tailwind,git,github,vscode&perline=7" />
+</p>
+
+
