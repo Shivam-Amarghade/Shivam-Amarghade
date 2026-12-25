@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shivam Amarghade 👋
 
-<!--
-**Shivam-Amarghade/Shivam-Amarghade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Backend Development Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science & Business Systems undergraduate passionate about building web applications and solving problems through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in Backend Development
+- 🌱 Learning Data Structures & Algorithms in Java
+- 🚀 Building projects with the MERN Stack
+- 🤝 Always open to learning and collaborating
+
+### 🛠️ Tech Stack
+
+- **Languages:** Java, JavaScript
+- **Frontend:** React.js, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/Shivam-Amarghade
+- LinkedIn: [Add your LinkedIn URL]
+
