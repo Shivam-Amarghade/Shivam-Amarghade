@@ -1,6 +1,6 @@
 # Hi, I'm Shivam Amarghade 👋
 
-**Full Stack Developer | Backend Development Enthusiast**
+**Full Stack Developer
 
 I'm a Computer Science & Business Systems graduate interested in building practical web applications, developing backend systems, and solving problems through code.
 
